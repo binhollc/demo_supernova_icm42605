@@ -1,5 +1,8 @@
 # demo_supernova_icm42605
 
+> [!WARNING]
+> **Deprecated — no longer maintained.** For Supernova and Pulsar in Python, use [pycosmicsdk](https://pypi.org/project/pycosmicsdk/) (`pip install pycosmicsdk`): [docs](https://binhollc.github.io/pycosmicsdk/) · [migration guide](https://binhollc.github.io/pycosmicsdk/migration.html). For C++, use [CosmicSDK](https://binhollc.github.io/CosmicSDK/). Questions: [support.binho.io](https://support.binho.io).
+
 This repository contains a demonstration project for interfacing with an ICM42605 sensor using the Supernova host adapter connected to the I3C bus. The project showcases how to initialize the sensor, read accelerometer and gyroscope data in real-time, and visualize this data using `matplotlib` in Python.
 
 ![Sensor_Data_Visualization](https://github.com/binhollc/demo_supernova_icm42605/assets/947449/107e83d5-790f-44d2-81d0-73047f33b08d)
